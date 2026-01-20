@@ -1,0 +1,30 @@
+.container { padding: 20rpx; background-color: #f8f8f8; min-height: 100vh; }
+.header { font-size: 36rpx; font-weight: bold; margin-bottom: 30rpx; text-align: center; }
+
+.input-card { background: #fff; padding: 30rpx; border-radius: 16rpx; margin-bottom: 30rpx; box-shadow: 0 4rpx 10rpx rgba(0,0,0,0.05); }
+.form-group { margin-bottom: 20rpx; }
+.label { font-size: 24rpx; color: #666; margin-bottom: 10rpx; display: block; }
+.input { border: 1rpx solid #ddd; padding: 15rpx; border-radius: 8rpx; font-size: 28rpx; }
+
+.btn-group { display: flex; gap: 20rpx; margin-top: 20rpx; }
+.btn-add { background: #28a745; color: #fff; flex: 1; }
+.btn-update { background: #ffc107; color: #000; flex: 1; }
+.btn-cancel { background: #6c757d; color: #fff; }
+
+.search-area { margin-top: 40rpx; }
+.title { font-size: 32rpx; font-weight: bold; }
+.search-box { display: flex; margin-top: 20rpx; gap: 10rpx; }
+.search-input { flex: 1; background: #fff; border: 1rpx solid #ddd; padding: 10rpx 20rpx; border-radius: 8rpx; }
+.btn-search { background: #007bff; color: #fff; }
+
+.bill-list { margin-top: 30rpx; background: #fff; border-radius: 16rpx; overflow: hidden; }
+.bill-item { padding: 20rpx; border-bottom: 1rpx solid #eee; }
+.header-item { background: #f1f1f1; font-weight: bold; font-size: 26rpx; }
+.bill-info { display: flex; align-items: center; justify-content: space-between; }
+.col { flex: 1; font-size: 26rpx; }
+.amount { color: #d9534f; font-weight: bold; }
+.ops { display: flex; gap: 20rpx; }
+.edit-text { color: #17a2b8; }
+.delete-text { color: #dc3545; }
+.note-text { font-size: 22rpx; color: #999; margin-top: 10rpx; }
+.empty { text-align: center; padding: 40rpx; color: #999; }
